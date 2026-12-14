@@ -16,3 +16,17 @@ PNG 88×88 con fondo transparente (en el mail se muestran a 22px).
 | Web | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/web.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/web.png |
 
 Los íconos son de [Bootstrap Icons](https://icons.getbootstrap.com/) 1.11.3 (licencia MIT, ver `iconos/LICENSE-bootstrap-icons`).
+
+## Logos
+
+Sacados en vectores del Manual de Marca 2024 (pág. 6: horizontal y vertical; pág. 10: isotipo), monocromos y con
+fondo transparente. Cada uno está en PNG (para mails) y en SVG (para web, impresión o para escalar sin perder calidad).
+`blanco/` para fondos oscuros, `negro/` para fondos claros.
+
+| Pieza | Blanco | Negro |
+|---|---|---|
+| Logo horizontal (PNG 1200×279) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/blanco/logo-horizontal.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/negro/logo-horizontal.png |
+| Logo vertical (PNG 800×422) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/blanco/logo-vertical.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/negro/logo-vertical.png |
+| Isotipo (PNG 256×256) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/blanco/isotipo.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/negro/isotipo.png |
+
+Las versiones SVG tienen la misma ruta, terminada en `.svg`.
