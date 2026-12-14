@@ -12,6 +12,7 @@ PNG 88×88 con fondo transparente (en el mail se muestran a 22px).
 |---|---|---|
 | Facebook | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/facebook.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/facebook.png |
 | LinkedIn | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/linkedin.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/linkedin.png |
+| Instagram | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/instagram.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/instagram.png |
 | X (Twitter) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/x.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/x.png |
 | Web | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/blanco/web.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/iconos/negro/web.png |
 
