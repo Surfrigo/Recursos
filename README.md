@@ -31,3 +31,13 @@ fondo transparente. Cada uno está en PNG (para mails) y en SVG (para web, impre
 | Isotipo (PNG 256×256) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/blanco/isotipo.png | https://raw.githubusercontent.com/Surfrigo/Recursos/main/logos/negro/isotipo.png |
 
 Las versiones SVG tienen la misma ruta, terminada en `.svg`.
+
+## CRM
+
+Imágenes para el CRM, subidas tal cual (sin recortar ni quitar fondos).
+
+| Pieza | URL |
+|---|---|
+| Logo horizontal negro (PNG 1411×331, fondo transparente) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/CRM/logo-horizontal-negro.png |
+| Isotipo celeste (PNG 862×640, fondo blanco) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/CRM/isotipo-celeste.png |
+| Logo vertical negro (PNG 1570×831, fondo gris claro) | https://raw.githubusercontent.com/Surfrigo/Recursos/main/CRM/logo-vertical-negro-fondo-gris.png |
